@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\source\\GrockTech\\POS_big-solo_updated\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\billing.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\billing.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\viewbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\viewbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\viewbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\viewbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\trackernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\trackernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\trackernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\trackernew.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\dailysales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\dailysales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\monthlybreakdown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\monthlybreakdown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\monthlybreakdown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\monthlybreakdown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\dailysales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\dailysales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|e:\\source\\grocktech\\pos_big-solo_updated\\gpos\\addproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\addproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\addproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\addproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|E:\\source\\GrockTech\\POS_big-solo_updated\\gpos\\viewproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE82E97D-8A4F-458A-9188-8CF8A3B68E14}|GPOS\\GPOS.csproj|solutionrelative:gpos\\viewproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Billing.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Billing.cs",
+              "RelativeDocumentMoniker": "GPOS\\Billing.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Billing.cs",
+              "RelativeToolTip": "GPOS\\Billing.cs",
+              "ViewState": "AgIAAAkDAAAAAAAAAAAAABcDAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:56:12.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Billing.Designer.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Billing.Designer.cs",
+              "RelativeDocumentMoniker": "GPOS\\Billing.Designer.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Billing.Designer.cs",
+              "RelativeToolTip": "GPOS\\Billing.Designer.cs",
+              "ViewState": "AgIAAGwCAAAAAAAAAAAAAG8CAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:52:26.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewBill.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\ViewBill.cs",
+              "RelativeDocumentMoniker": "GPOS\\ViewBill.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\ViewBill.cs",
+              "RelativeToolTip": "GPOS\\ViewBill.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAADsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:39:23.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Form1.cs",
+              "RelativeDocumentMoniker": "GPOS\\Form1.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Form1.cs [Design]",
+              "RelativeToolTip": "GPOS\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:29:11.711Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Form1.cs",
+              "RelativeDocumentMoniker": "GPOS\\Form1.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Form1.cs",
+              "RelativeToolTip": "GPOS\\Form1.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAtwDwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:29:15.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Billing.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Billing.cs",
+              "RelativeDocumentMoniker": "GPOS\\Billing.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Billing.cs [Design]",
+              "RelativeToolTip": "GPOS\\Billing.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T16:28:22.255Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ViewBill.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\ViewBill.cs",
+              "RelativeDocumentMoniker": "GPOS\\ViewBill.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\ViewBill.cs [Design]",
+              "RelativeToolTip": "GPOS\\ViewBill.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:20:04.967Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Login.cs",
+              "RelativeDocumentMoniker": "GPOS\\Login.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Login.cs",
+              "RelativeToolTip": "GPOS\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:09:19.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Login.cs",
+              "RelativeDocumentMoniker": "GPOS\\Login.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Login.cs [Design]",
+              "RelativeToolTip": "GPOS\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:03:00.627Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Program.cs",
+              "RelativeDocumentMoniker": "GPOS\\Program.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\Program.cs",
+              "RelativeToolTip": "GPOS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:29:55.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrackerNew.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\TrackerNew.cs",
+              "RelativeDocumentMoniker": "GPOS\\TrackerNew.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\TrackerNew.cs [Design]",
+              "RelativeToolTip": "GPOS\\TrackerNew.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:11:58.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrackerNew.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\TrackerNew.cs",
+              "RelativeDocumentMoniker": "GPOS\\TrackerNew.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\TrackerNew.cs",
+              "RelativeToolTip": "GPOS\\TrackerNew.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADkAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:12:04.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MonthlyBreakdown.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\MonthlyBreakdown.cs",
+              "RelativeDocumentMoniker": "GPOS\\MonthlyBreakdown.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\MonthlyBreakdown.cs [Design]",
+              "RelativeToolTip": "GPOS\\MonthlyBreakdown.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:04:12.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MonthlyBreakdown.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\MonthlyBreakdown.cs",
+              "RelativeDocumentMoniker": "GPOS\\MonthlyBreakdown.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\MonthlyBreakdown.cs",
+              "RelativeToolTip": "GPOS\\MonthlyBreakdown.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T13:04:44.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DailySales.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\DailySales.cs",
+              "RelativeDocumentMoniker": "GPOS\\DailySales.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\DailySales.cs [Design]",
+              "RelativeToolTip": "GPOS\\DailySales.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:28:22.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DailySales.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\DailySales.cs",
+              "RelativeDocumentMoniker": "GPOS\\DailySales.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\DailySales.cs",
+              "RelativeToolTip": "GPOS\\DailySales.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:41:54.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddProducts.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\AddProducts.cs",
+              "RelativeDocumentMoniker": "GPOS\\AddProducts.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\AddProducts.cs [Design]",
+              "RelativeToolTip": "GPOS\\AddProducts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T16:56:51.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddProducts.cs",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\AddProducts.cs",
+              "RelativeDocumentMoniker": "GPOS\\AddProducts.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\AddProducts.cs",
+              "RelativeToolTip": "GPOS\\AddProducts.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwEwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T16:59:05.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ViewProducts.cs [Design]",
+              "DocumentMoniker": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\ViewProducts.cs",
+              "RelativeDocumentMoniker": "GPOS\\ViewProducts.cs",
+              "ToolTip": "E:\\source\\GrockTech\\POS_big-solo_updated\\GPOS\\ViewProducts.cs [Design]",
+              "RelativeToolTip": "GPOS\\ViewProducts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T17:25:04.839Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
